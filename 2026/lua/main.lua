@@ -1,5 +1,5 @@
 -- Constants
-local DAYS_LIMIT = { MIN = 1, MAX = 1 }
+local DAYS_LIMIT = { MIN = 1, MAX = 2 }
 local SOLUTION_FORMAT = "days/day%d"
 local INPUT_FORMAT = "inputs/day%d_%s.txt"
 
