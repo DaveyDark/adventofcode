@@ -2,6 +2,7 @@
 <img src="./.assets/christmas_ferris.png" width="164">
 <img src="./.assets/christmas_gofer.png" width="164">
 <img src="./.assets/zig.png" width="164">
+<img src="./.assets/lua.png" width="164">
 </span>
 
 # 🎄 Advent of Code
@@ -21,19 +22,18 @@ donate to him [here][aoc-support]. If you want to hang out with other fellow
 coders, discuss about puzzles and solutions, or just have a look around, you can
 join the official subreddit: [r/adventofcode][aoc-reddit]
 
-
 About this repository
 ---------------------
 
 In this repository you can find my solutions for the puzzles
 
 ### Folder Structure:
+
 - The root directory has folders for each year of AOC
 - Each year has subfolders for different languages for the solutions
 - Each language folder will have different folders for each day which will contain the solutions and the inputs for the day
 
-
-[aoc-about]:   https://adventofcode.com/2019/about
-[aoc-eric]:    https://twitter.com/ericwastl
+[aoc-about]: https://adventofcode.com/2019/about
+[aoc-eric]: https://twitter.com/ericwastl
 [aoc-support]: https://adventofcode.com/2019/support
-[aoc-reddit]:  https://www.reddit.com/r/adventofcode/
+[aoc-reddit]: https://www.reddit.com/r/adventofcode/
